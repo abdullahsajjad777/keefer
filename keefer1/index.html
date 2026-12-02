@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <a><img src="../pic/logo.png" alt="logo" class="logo"></a>
+
+            <div class="header-contact">
+                <h5 class="call-label">CALL OUR OFFICE NOW !</h5>
+                <h5 class="call-number">540.433.6906</h5>
+                <p class="call-tagline">Get Your Questions Answered Fast</p>
+            </div>
+        </div>
+
+        <div class="nav-bar">
+            <!-- Desktop nav -->
+            <nav class="nav-desktop">
+                <a href="#" class="nav-home">HOME</a>
+                <a href="#">BIOGRAPHY</a>
+                <a href="#">BLOG</a>
+                <a href="#">AREA WE SERVE</a>
+                <a href="#">LIBRARY</a>
+                <a href="#">CONTACT</a>
+            </nav>
+
+            <!-- Hamburger button (visible below md) -->
+            <button id="menuBtn" class="menu-btn" aria-label="Toggle menu">
+                <i id="menuIcon" class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile menu (visible below md, opens on click) -->
+        <div id="mobileMenu" class="hidden mobile-menu">
+            <a href="#" class="mobile-link mobile-link--home">HOME</a>
+            <a href="#" class="mobile-link mobile-link--bordered">BIOGRAPHY</a>
+            <a href="#" class="mobile-link mobile-link--bordered">BLOG</a>
+            <a href="#" class="mobile-link mobile-link--bordered">AREA WE SERVE</a>
+            <a href="#" class="mobile-link mobile-link--bordered">LIBRARY</a>
+            <a href="#" class="mobile-link mobile-link--bordered">CONTACT</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-banner">
+                <img src="../pic/gurantee_banner.gif" class="hero-banner-img" alt="home bannner">
+            </div>
+
+            <div class="hero-form">
+                <div class="form-heading-row">
+                    <div>
+                        <h1 class="form-badge">QUESTIONS?</h1>
+                    </div>
+                    <div class="form-heading-text">
+                        <h2 class="form-title"> Have a <span class="form-title-accent">Question</span><br>
+                            About Your Case?</h2>
+                    </div>
+                </div>
+
+                <div class="form-intro">
+                    <p>Enter your information and get your questions answered <br class="br-xl"> quickly and discreetly or call us
+                        at: <span class="bold">540.433.6906</span>
+                    </p>
+                </div>
+
+                <div class="form-fields">
+                    <div class="form-field-list">
+                        <div>
+                            <label class="form-label">NAME:</label>
+                            <input type="text" class="form-input">
+                        </div>
+
+                        <div>
+                            <label class="form-label">EMAIL:</label>
+                            <input type="email" class="form-input">
+                        </div>
+
+                        <div>
+                            <label class="form-label">PHONE:</label>
+                            <input type="number" class="form-input">
+                        </div>
+                    </div>
+                    <div class="form-stamp">
+                        <img src="../pic/confidential.png" alt="" class="form-stamp-img">
+                    </div>
+                </div>
+
+                <div class="form-textarea-wrap">
+                    <textarea placeholder="Tell us about your case here...." class="form-textarea"></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <p class="privacy-note">100% Privacy Guranteeed</p>
+                    <h1 class="form-submit">Ask Us About Your Case <a><i class="fa-solid fa-caret-right"></i></a></h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section>
+            <div class="features">
+                <!-- Column 1 -->
+                <div class="feature-col-1">
+                    <h1 class="feature-title feature-title--gray">CHARGED WITH <span class="text-red">DUI?</span></h1>
+                    <h2 class="feature-subtitle">FREE CASE EVALUATION</h2>
+                    <p class="feature-text feature-text--first">Being Charged With a DUI <br class="br-md"> can be scary. Get the help<br class="br-md">
+                        you deserve
+                    </p>
+                    <p class="feature-text feature-text--second">Click here to us know <br class="br-md">
+                        how can help you with <br class="br-md"> your case</p>
+                    <img src="../pic/paste_board.gif" class="clipboard-img">
+
+                    <div class="feature-cta-wrap">
+                        <div class="cta cta--clipboard">
+                            <h1 class="cta-btn">Click Here <a><i class="fa-solid fa-caret-right"></i></a></h1>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="feature-col-2">
+                    <div class="promo promo-blog">
+                        <div class="promo-body">
+                            <h1 class="feature-title">LAW <span class="text-red">BLOG</span></h1>
+                            <p class="feature-text">Learn more about <br class="br-md">
+                                Virgina Traffic Laws.
+                            </p>
+                            <div class="promo-cta-wrap">
+                                <div class="cta">
+                                    <h1 class="cta-btn">Click Here <a><i class="fa-solid fa-caret-right"></i></a></h1>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="promo-img-box">
+                            <img src="../pic/pic1.gif" class="promo-img promo-img--blog">
+                        </div>
+                    </div>
+                    <!--SECOND DIV-->
+                    <div class="promo promo-results">
+                        <div class="promo-body promo-body--results">
+                            <h1 class="feature-title">CASE <span class="text-red">RESULTS</span></h1>
+                            <p class="feature-text">See how we help our client <br class="br-md">
+                                Read our latest case results
+                            </p>
+                            <div class="promo-cta-wrap">
+                                <div class="cta">
+                                    <h1 class="cta-btn">Click Here <a><i class="fa-solid fa-caret-right"></i></a></h1>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="promo-img-box">
+                            <img src="../pic/order_icon.gif" alt="" class="promo-img promo-img--results">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="feature-col-3">
+                    <div class="badges">
+                        <img src="../pic/avo_rating_large.gif" class="badge-img">
+                        <img src="../pic/national_college_large.gif" class="badge-img badge-img--padded">
+                    </div>
+                    <h2 class="feature-title feature-title--cert">CERTIFACATES&</h2>
+                    <h2 class="feature-title feature-title--accent">CREDENTIAL</h2>
+                    <p class="feature-text feature-text--cert">Keefer Law Firm has protected the <br class="br-lg">
+                        rights of Virginains has over 30 years
+                    </p>
+                    <div class="cert-cta-wrap">
+                        <div class="cta cta--cert">
+                            <h1 class="cta-btn">Click Here <a><i class="fa-solid fa-caret-right"></i></a></h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTENT -->
+        <section class="content">
+            <div class="sidebar">
+                <h1 class="section-title">PRACTICE <span class="text-red">AREA</span></h1>
+                <div class="practice-list">
+                    <div class="practice-card practice-card--shadow">
+                        <div class="practice-bar"></div>
+                        <div class="practice-body">
+                            <h1 class="practice-title">DUI & DWI</h1>
+                            <p class="practice-more">LEARN MORE <a class="practice-arrow"><i
+                                        class="fa-solid fa-caret-right"></i></a></p>
+                        </div>
+                    </div>
+
+                    <div class="practice-card">
+                        <div class="practice-bar"></div>
+                        <div class="practice-body">
+                            <h1 class="practice-title">RECKLESS DRIVING</h1>
+                            <p class="practice-more">LEARN MORE <a class="practice-arrow"><i
+                                        class="fa-solid fa-caret-right"></i></a></p>
+                        </div>
+                    </div>
+
+                    <div class="practice-card">
+                        <div class="practice-bar"></div>
+                        <div class="practice-body">
+                            <h1 class="practice-title">SPEEDING TICKETS</h1>
+                            <p class="practice-more">LEARN MORE <a class="practice-arrow"><i
+                                        class="fa-solid fa-caret-right"></i></a></p>
+                        </div>
+                    </div>
+
+                    <div class="practice-card">
+                        <div class="practice-bar"></div>
+                        <div class="practice-body">
+                            <h1 class="practice-title">TRAFFIC VIOLATION</h1>
+                            <p class="practice-more">LEARN MORE <a class="practice-arrow"><i
+                                        class="fa-solid fa-caret-right"></i></a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="learn-more">
+                    <h1 class="learn-more-title">
+                        LEARN <span class="text-red">MORE</span> ABOUT
+                    </h1>
+
+                    <div class="learn-more-list">
+                        <h1>MENU</h1>
+                        <h1>AREA</h1>
+                        <h1>HERE</h1>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main-text">
+                <h1 class="page-title">&lt;H1&gt;PAGE TITLE HERE</h1>
+
+                <p class="body-text--first">
+                    Asunt in anim uis aute irure dolor in reprehenderit in voluptate velit esse
+                    cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat
+                    non proident, sunt in anim id est laborum. Allamco laboris nisi ut aliquip
+                    ex ea commodo consequat. Aser velit esse cillum dolore eu fugiat nulla
+                    pariatur.
+                </p>
+
+                <p class="body-text--second">
+                    Excepteur sint occaecat cupidatat non proident, sunt in anim id est
+                    laborum. Asunt in anim uis aute irure dolor in reprehenderit in voluptate
+                    velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                    cupidatat non proident, sunt in anim id est laborum. Allamco laboris nisi
+                    ut aliquip ex ea commodo consequat. Aser velit esse cillum dolore eu fugiat
+                    nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+                    anim id est laborum.
+                </p>
+            </div>
+
+            <div class="aside">
+                <div class="aside-links">
+                    <div>
+                        <h1 class="aside-title">CLIENTS</h1>
+                        <h1 class="aside-title aside-title--accent">TESTIMONAILS</h1>
+                        <p class="aside-text aside-text--first">Read what others say</p>
+                        <p class="aside-text">about  Keefer Law Firm</p>
+
+                        <div class="aside-cta">
+                            <h1 class="aside-cta-btn">Click Here <a><i class="fa-solid fa-caret-right"></i></a></h1>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h1 class="aside-title">DOWNLOADS</h1>
+                        <h1 class="aside-title aside-title--accent">FREE <span class="text-black">REPORTS</span></h1>
+                        <p class="aside-text aside-text--first">Read what others say</p>
+                        <p class="aside-text">about  Keefer Law Firm</p>
+
+                        <div class="aside-cta">
+                            <h1 class="aside-cta-btn">Click Here <a><i class="fa-solid fa-caret-right"></i></a></h1>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h1 class="aside-title">CONTACT</h1>
+                        <h1 class="aside-title aside-title--accent"> OUR <span class="text-black">OFFICES</span></h1>
+                        <p class="aside-text aside-text--first">Read what others say</p>
+                        <p class="aside-text">about  Keefer Law Firm</p>
+
+                        <div class="aside-cta">
+                            <h1 class="aside-cta-btn">Click Here <a><i class="fa-solid fa-caret-right"></i></a></h1>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="aside-badges">
+                    <div class="aside-badge">
+                        <img src="../pic/avo_rating_large.gif" class="aside-badge-img aside-badge-img--rating">
+                    </div>
+
+                    <div class="aside-badge">
+                        <img src="../pic/national_college_large.gif" class="aside-badge-img aside-badge-img--college">
+                    </div>
+                </div>
+
+                <div class="follow">
+                    <div>
+                        <h1 class="follow-title">FOLLOW <span class="text-red">US</span></h1>
+                    </div>
+                    <div class="follow-line"></div>
+                    <div class="follow-icons">
+                        <a><img src="../pic/fb_icon.gif"></a>
+                        <a><img src="../pic/google_icon.gif"></a>
+                        <a><img src="../pic/twitter_icon.gif"></a>
+                        <a><img src="../pic/linked_icon.gif"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
